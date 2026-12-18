@@ -49,10 +49,18 @@ Cryptography-Security-Toolkit/
 Step 1: Install Required Library**
 
 ```bash
-pip install cryptography
+python -m pip install cryptography
+```
+```or
+py -m pip install cryptography
+```
+Step 2 : Check Installation
+
+```bash
+python -c "from cryptography.fernet import Fernet; print('Installation Successful!')"
 ```
 
-**Step 4: Run the Application**
+Step 3: Run the Application
 
 ```bash
 python main.py
